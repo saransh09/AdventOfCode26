@@ -1,4 +1,4 @@
 (executables
- (public_names aoc p01 p02)
- (names main p01 p02)
+ (public_names aoc p01 p02 p03)
+ (names main p01 p02 p03)
  (libraries aoc))
